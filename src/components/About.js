@@ -10,7 +10,7 @@
             <${SectionHeader}
               label="01 · About Me"
               title=${about.heading}
-              subtitle="Bridging analytical foundations in Artificial Intelligence with practical software and hardware experimentation."
+              subtitle="AI undergraduate combining software intelligence with practical engineering."
             />
           <//>
 

@@ -1,6 +1,5 @@
 // ============================================================================
 // Centralized Portfolio Data
-// Edit this file to update links, add projects, certifications, or CV paths.
 // ============================================================================
 
 window.PORTFOLIO_DATA = {
@@ -11,7 +10,7 @@ window.PORTFOLIO_DATA = {
     heroHeading: "Building Intelligent Solutions for Real-World Problems.",
     title: "BS Artificial Intelligence Student · AI/ML & NLP · Python Developer",
     shortIntro:
-      "I'm an Artificial Intelligence undergraduate passionate about Machine Learning, Deep Learning, and Natural Language Processing. I enjoy exploring how intelligent systems work and transforming ideas into practical solutions through programming, data, and hardware integration.",
+      "AI undergraduate at UET Lahore focused on Machine Learning, Deep Learning, NLP, Python, and software–hardware integration.",
     photoCandidates: [
       "assets/profile-studio.jpg",
       "assets/Professional Outdoor Portrait (1).png",
@@ -26,7 +25,7 @@ window.PORTFOLIO_DATA = {
     phone: "+92 321 0000951",
     phoneHref: "tel:+923210000951",
     linkedinUrl: "https://linkedin.com/in/abdulrehman-5a5739375",
-    githubUrl: "", // Placeholder: add your GitHub profile URL, e.g. "https://github.com/username"
+    githubUrl: "",
     location: "Lahore, Pakistan"
   },
 
@@ -45,29 +44,24 @@ window.PORTFOLIO_DATA = {
   about: {
     heading: "Curiosity Drives Innovation.",
     paragraphs: [
-      "I'm currently pursuing my Bachelor's degree in Artificial Intelligence at the University of Engineering and Technology, Lahore. My interests include Machine Learning, Deep Learning, NLP, and emerging AI technologies.",
-      "I am particularly interested in understanding how intelligent systems can solve practical problems. Beyond software, I enjoy exploring the integration of AI with hardware to create solutions that interact with the real world.",
-      "My long-term goal is to become an AI Engineer capable of developing intelligent applications, integrating APIs and Large Language Models, and building useful AI-powered products.",
-      "I believe in continuous learning, experimentation, and turning theoretical knowledge into practical implementations."
+      "Pursuing a BS in Artificial Intelligence at UET Lahore with focus on Machine Learning, Deep Learning, NLP, and emerging AI.",
+      "Focused on turning theory into practical AI applications, LLM/API workflows, and software–hardware systems."
     ],
     highlights: [
       {
         title: "AI & Machine Learning",
         icon: "cpu",
-        description:
-          "Building practical intuition in data preprocessing, classification models, and foundational deep learning & NLP concepts."
+        description: "Data preprocessing, classification models, and DL/NLP foundations."
       },
       {
         title: "Real-World Problem Solving",
         icon: "target",
-        description:
-          "Applying structured analytical thinking and Python workflows to turn raw datasets and ideas into measurable outcomes."
+        description: "Python data workflows delivering clear, measurable results."
       },
       {
         title: "Software + Hardware Integration",
         icon: "circuit",
-        description:
-          "Bridging intelligent software logic with digital systems and FPGA hardware design to understand computation from RTL up."
+        description: "Connecting intelligent software with SystemVerilog & FPGA logic."
       }
     ]
   },
@@ -80,39 +74,17 @@ window.PORTFOLIO_DATA = {
       duration: "2025–2029",
       status: "Currently Pursuing",
       current: true,
-      note: "Focusing on core AI, programming, data structures, machine learning fundamentals, and digital logic systems."
-    },
-    {
-      institution: "KIPS College",
-      degree: "Intermediate (F.Sc. Pre-Medical)",
-      campus: null,
-      duration: null,
-      status: "Completed",
-      current: false,
-      note: "Built a disciplined analytical foundation in quantitative sciences before transitioning into Artificial Intelligence."
-    },
-    {
-      institution: "Government Atta Muhammad Islamia High School No. 1, Gujranwala",
-      degree: "Matriculation",
-      campus: null,
-      duration: null,
-      status: "Completed",
-      current: false,
-      note: "Completed secondary education with emphasis on science and mathematics."
+      note: "Core focus: Artificial Intelligence, Python, Data Structures, ML Fundamentals, and Digital Logic Design."
     }
   ],
 
-  // Honest proficiency tiers without fabricated percentages:
-  // "practical"    -> Applied in projects or internship work
-  // "foundational" -> Coursework & certified conceptual foundations
-  // "learning"     -> Actively studying and deepening capability
   skillCategories: [
     {
       title: "Machine Learning & Data",
       icon: "database",
-      description: "Hands-on data workflows applied to real-world classification datasets.",
+      description: "Applied data & classification workflows.",
       skills: [
-        { name: "Data Cleaning and Preprocessing", level: "practical" },
+        { name: "Data Cleaning & Preprocessing", level: "practical" },
         { name: "Feature Engineering", level: "practical" },
         { name: "Exploratory Data Analysis", level: "practical" },
         { name: "Binary Classification", level: "practical" },
@@ -122,7 +94,7 @@ window.PORTFOLIO_DATA = {
     {
       title: "Programming & Libraries",
       icon: "code",
-      description: "Languages and libraries for scripting, data manipulation, and visualization.",
+      description: "Core languages, data libraries, and version control.",
       skills: [
         { name: "Python", level: "practical" },
         { name: "Pandas & NumPy", level: "practical" },
@@ -134,11 +106,10 @@ window.PORTFOLIO_DATA = {
     {
       title: "AI Foundations",
       icon: "brain",
-      description: "Conceptual grounding and structured study across core AI disciplines.",
+      description: "Core AI disciplines and prompt design.",
       skills: [
-        { name: "Artificial Intelligence Fundamentals", level: "foundational" },
-        { name: "Machine Learning Fundamentals", level: "foundational" },
-        { name: "Natural Language Processing Fundamentals", level: "learning" },
+        { name: "AI & ML Fundamentals", level: "foundational" },
+        { name: "NLP Fundamentals", level: "learning" },
         { name: "Deep Learning Fundamentals", level: "learning" },
         { name: "Prompt Engineering", level: "practical" }
       ]
@@ -146,9 +117,9 @@ window.PORTFOLIO_DATA = {
     {
       title: "Professional Skills",
       icon: "users",
-      description: "Communication and collaboration strengthened through teaching and teamwork.",
+      description: "Communication, documentation, and teamwork.",
       skills: [
-        { name: "Research and Analysis", level: "practical" },
+        { name: "Research & Analysis", level: "practical" },
         { name: "Technical Documentation", level: "practical" },
         { name: "Team Collaboration", level: "practical" },
         { name: "Written Communication", level: "practical" }
@@ -163,30 +134,25 @@ window.PORTFOLIO_DATA = {
       title: "Global Power Plants — Renewable vs. Non-Renewable Classification",
       category: "Machine Learning / Data Analysis",
       description:
-        "Developed a machine learning project to classify global power plants into renewable and non-renewable categories using real-world power generation data.",
+        "Binary classification model categorizing global power plants using real-world generation data.",
       technologies: ["Python", "Pandas", "Matplotlib", "Machine Learning"],
       metrics: [
-        { label: "Classification Accuracy", value: "88.9%" },
-        { label: "Records Processed", value: "34,934" },
-        { label: "Countries Covered", value: "179" }
+        { label: "Accuracy", value: "88.9%" },
+        { label: "Records", value: "34,934" },
+        { label: "Countries", value: "179" }
       ],
       contributions: [
-        "Cleaned and preprocessed 34,934 power plant records across 179 countries.",
-        "Performed exploratory data analysis.",
-        "Applied feature engineering.",
-        "Trained and evaluated a binary classification model.",
-        "Achieved 88.9% classification accuracy.",
-        "Visualized power plant capacity and commissioning trends."
+        "Cleaned 34,934 records across 179 countries.",
+        "Performed EDA and feature engineering.",
+        "Trained & evaluated classifier (88.9% accuracy).",
+        "Visualized capacity and commissioning trends."
       ],
       caseStudy: {
-        problem:
-          "Real-world global energy datasets contain missing values, inconsistent fuel metadata, and wide regional variations across thousands of power facilities.",
-        approach:
-          "Cleaned 34,934 records spanning 179 countries using Pandas, engineered domain-relevant features, explored capacity and commissioning year distributions via Matplotlib, and trained a binary classifier to separate renewable from non-renewable plants.",
-        outcome:
-          "Reached 88.9% classification accuracy alongside clear visual breakdowns of global capacity and commissioning trends."
+        problem: "Global energy data contained missing fields and wide regional inconsistencies.",
+        approach: "Cleaned 34,934 records with Pandas, engineered features, visualized trends, and trained a binary classifier.",
+        outcome: "Achieved 88.9% classification accuracy across 179 countries."
       },
-      githubUrl: "" // Placeholder: add repository URL when available
+      githubUrl: ""
     },
     {
       id: "parameterized-nbit-alu",
@@ -194,29 +160,24 @@ window.PORTFOLIO_DATA = {
       title: "Parameterized N-Bit ALU Design",
       category: "Digital Systems / Hardware Design",
       description:
-        "Designed a modular, parameterized Arithmetic Logic Unit for digital systems, supporting 24 different operations.",
+        "Modular, width-configurable SystemVerilog ALU supporting 24 operations for FPGA.",
       technologies: ["SystemVerilog", "Vivado", "QuestaSim", "Nexys A7 FPGA"],
       metrics: [
-        { label: "Supported Operations", value: "24" },
+        { label: "Operations", value: "24" },
         { label: "Architecture", value: "N-Bit RTL" },
-        { label: "Target Platform", value: "Nexys A7" }
+        { label: "Platform", value: "Nexys A7" }
       ],
       contributions: [
-        "Developed a width-configurable ALU architecture.",
-        "Implemented 24 operations.",
-        "Designed reusable RTL modules.",
-        "Simulated and validated the design.",
-        "Worked with status flags and FPGA implementation."
+        "Parameterized N-bit reusable RTL architecture.",
+        "Implemented 24 operations with status flags.",
+        "Simulated in QuestaSim & synthesized in Vivado (Nexys A7)."
       ],
       caseStudy: {
-        problem:
-          "Fixed-width arithmetic logic units require rewriting RTL when datapath widths change across different digital subsystems.",
-        approach:
-          "Structured a parameterized SystemVerilog RTL design supporting arbitrary N-bit widths, 24 distinct arithmetic/logic operations, and status flag outputs, then verified functionality in QuestaSim and synthesized for the Nexys A7 FPGA using Vivado.",
-        outcome:
-          "Delivered a reusable, simulation-validated modular hardware block ready for FPGA deployment."
+        problem: "Fixed-width ALUs require RTL rewrites across varying datapath widths.",
+        approach: "Built parameterized SystemVerilog RTL with 24 operations and status flags; verified via QuestaSim and Vivado.",
+        outcome: "Reusable, simulation-validated hardware block ready for Nexys A7 FPGA."
       },
-      githubUrl: "" // Placeholder: add repository URL when available
+      githubUrl: ""
     }
   ],
 
@@ -224,22 +185,19 @@ window.PORTFOLIO_DATA = {
     {
       role: "Python Programming Intern",
       organization: "CodeAlpha",
-      period: "10 May 2026 – 10 June 2026",
+      period: "May 2026 – June 2026",
       type: "Virtual Internship",
       highlights: [
-        "Participated in the CodeAlpha Virtual Internship Program.",
-        "Focused on Python programming.",
-        "Developed practical programming experience through internship activities."
+        "Built practical Python scripts and solved programming tasks."
       ]
     },
     {
-      role: "Mathematics and Sciences Teacher",
+      role: "Mathematics & Sciences Teacher",
       organization: "Academy of Mathematics and Sciences",
-      period: "Sep 2024 – Jan 2025 (~6 months)",
-      type: "Teaching Experience",
+      period: "Sep 2024 – Jan 2025",
+      type: "Teaching (~6 months)",
       highlights: [
-        "Worked as a teacher after completing Intermediate education.",
-        "Developed communication, explanation, time-management, and interpersonal skills."
+        "Taught Mathematics & Sciences; strengthened communication and clarity."
       ]
     }
   ],
@@ -285,118 +243,101 @@ window.PORTFOLIO_DATA = {
       id: "claude-101",
       title: "Claude 101",
       issuer: "Anthropic",
-      date: "Not listed on certificate",
+      date: "Completed",
       fileType: "pdf",
       filePath: "assets/certificates/certificate-imay79arroa9-1781468200.pdf",
       fileName: "certificate-imay79arroa9-1781468200.pdf",
       verifyUrl: "",
-      verifyNote: "Verification link pending / not listed on certificate.",
+      verifyNote: null,
       collaborators: null
     },
     {
       id: "ai-fluency",
       title: "AI Fluency: Framework & Foundations",
       issuer: "Anthropic",
-      date: "Not listed on certificate",
+      date: "Completed",
       fileType: "pdf",
       filePath: "assets/certificates/certificate-jjxbktebhz9v-1781467187.pdf",
       fileName: "certificate-jjxbktebhz9v-1781467187.pdf",
       verifyUrl: "",
-      verifyNote: "Verification link pending / not listed on certificate.",
-      collaborators: "UCC, Ringling College of Art + Design, and HEA Higher Education Authority / National Forum"
+      verifyNote: null,
+      collaborators: "UCC, Ringling College of Art + Design, HEA"
     },
     {
       id: "codealpha-internship",
       title: "Python Programming Internship",
       issuer: "CodeAlpha",
-      date: "10 May 2026 – 10 June 2026",
+      date: "May 2026 – June 2026",
       fileType: "pdf",
       filePath: "assets/certificates/Abdul Rehman.pdf",
       fileName: "Abdul Rehman.pdf",
       verifyUrl: "",
-      verifyNote: "Student ID: CA/DF1/67802 · Issued 27th June 2026",
+      verifyNote: "ID: CA/DF1/67802",
       collaborators: null
     }
   ],
 
   services: [
     {
-      title: "Machine Learning Development",
+      title: "Machine Learning",
       icon: "cpu",
-      items: [
-        "Developing classification models",
-        "Model training and evaluation",
-        "Practical ML experimentation"
-      ]
+      items: ["Classification models", "Training & evaluation", "ML experimentation"]
     },
     {
-      title: "Data Cleaning & Analysis",
+      title: "Data Analysis",
       icon: "barChart",
-      items: [
-        "Data preprocessing",
-        "Exploratory data analysis",
-        "Feature engineering and visualization"
-      ]
+      items: ["Data cleaning", "Exploratory analysis", "Feature engineering & plots"]
     },
     {
       title: "Prompt Engineering",
       icon: "sparkles",
-      items: [
-        "Designing effective prompts",
-        "Improving AI interaction workflows",
-        "Structuring prompts for productivity"
-      ]
+      items: ["Effective prompt design", "AI workflow optimization", "Structured prompting"]
     },
     {
-      title: "Python Programming & Automation",
+      title: "Python & Automation",
       icon: "terminal",
-      items: [
-        "Python scripting",
-        "Repetitive task automation",
-        "Data processing solutions"
-      ]
+      items: ["Python scripting", "Task automation", "Data processing"]
     }
   ],
 
   careerInterests: {
     heading: "Where I'm Heading",
-    disclaimer:
-      "Active learning tracks and long-term engineering interests I am currently exploring alongside my BS in Artificial Intelligence.",
+    disclaimer: "Active learning tracks alongside my BS in Artificial Intelligence.",
     topics: [
       {
         name: "Large Language Models (LLMs)",
         tag: "01",
-        summary: "Understanding transformer architectures, context orchestration, and applied LLM workflows."
+        summary: "Transformer workflows and context orchestration."
       },
       {
         name: "API Integration",
         tag: "02",
-        summary: "Connecting AI models and Python backends to external services and real user applications."
+        summary: "Connecting AI models and Python backends to applications."
       },
       {
         name: "Generative AI",
         tag: "03",
-        summary: "Exploring structured generation, prompt frameworks, and responsible creative tooling."
+        summary: "Structured generation and applied prompt systems."
       },
       {
         name: "Advanced Machine Learning",
         tag: "04",
-        summary: "Deepening model selection, validation rigor, and feature engineering beyond baseline classifiers."
+        summary: "Model selection, validation, and feature engineering."
       },
       {
         name: "Deep Learning",
         tag: "05",
-        summary: "Studying neural architectures, representation learning, and training fundamentals."
+        summary: "Neural architectures and representation learning."
       },
       {
         name: "NLP Applications",
         tag: "06",
-        summary: "Building text understanding, semantic workflows, and language-driven utilities."
+        summary: "Text understanding and language-driven tools."
       },
       {
         name: "AI + Hardware Integration",
         tag: "07",
-        summary: "Combining intelligent software with digital systems and embedded/FPGA hardware."
+        summary: "Intelligent software paired with embedded & FPGA systems."
       }
     ]
   }

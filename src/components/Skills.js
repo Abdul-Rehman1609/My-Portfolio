@@ -52,10 +52,10 @@
                   <span>03 · Technical Skills</span>
                 </div>
                 <h2 className="font-heading text-3xl sm:text-4xl font-semibold tracking-tight text-[var(--text-primary)]">
-                  Core Competencies & Foundations
+                  Technical Skills
                 </h2>
                 <p className="mt-3 text-base text-[var(--text-secondary)] leading-relaxed">
-                  Filter by proficiency tier to distinguish applied skills from coursework foundations and active learning tracks.
+                  Filter by practical experience, coursework foundations, or active learning.
                 </p>
               </div>
 

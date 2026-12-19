@@ -9,8 +9,8 @@
           <${Reveal}>
             <${SectionHeader}
               label="02 · Education"
-              title="Academic Foundation"
-              subtitle="Formal academic progression leading into specialized Artificial Intelligence engineering studies."
+              title="Academic Background"
+              subtitle="Undergraduate studies in Artificial Intelligence."
             />
           <//>
 
