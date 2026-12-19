@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abdul Rehman — Aspiring AI Engineer | BS AI Student at UET Lahore</title>
+    <meta
+      name="description"
+      content="Portfolio of Abdul Rehman, BS Artificial Intelligence undergraduate at UET Lahore. Focused on Python, Machine Learning, Deep Learning, NLP, and software-hardware integration."
+    />
+    <meta
+      name="keywords"
+      content="Abdul Rehman, AI Engineer Portfolio, BS Artificial Intelligence, UET Lahore, Python Developer, Machine Learning, NLP, SystemVerilog, FPGA"
+    />
+    <meta name="author" content="Abdul Rehman" />
+    <meta property="og:title" content="Abdul Rehman — AI Engineer Portfolio" />
+    <meta
+      property="og:description"
+      content="Building Intelligent Solutions for Real-World Problems. Explore projects, skills, certifications, and experience."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Fonts: Space Grotesk (Headings), Inter (Body), JetBrains Mono (Technical Labels) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              canvas: "#090B0E",
+              surface: "#101318",
+              hairline: "#1F242D"
+            },
+            fontFamily: {
+              heading: ["Space Grotesk", "Inter", "sans-serif"],
+              sans: ["Inter", "sans-serif"],
+              mono: ["JetBrains Mono", "monospace"]
+            }
+          }
+        }
+      };
+    </script>
+
+    <!-- Custom Design System Styles -->
+    <link rel="stylesheet" href="src/styles/custom.css" />
+
+    <!-- React 18 & HTM (Zero-build modular React, works via file:// and HTTP) -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/htm@3.1.1/dist/htm.umd.js"></script>
+
+    <!-- Modular Application Scripts -->
+    <script defer src="src/setup.js"></script>
+    <script defer src="src/data/portfolioData.js"></script>
+    <script defer src="src/components/Icons.js"></script>
+    <script defer src="src/components/Reveal.js"></script>
+    <script defer src="src/components/NeuralCanvas.js"></script>
+    <script defer src="src/components/Navbar.js"></script>
+    <script defer src="src/components/Hero.js"></script>
+    <script defer src="src/components/About.js"></script>
+    <script defer src="src/components/Education.js"></script>
+    <script defer src="src/components/Skills.js"></script>
+    <script defer src="src/components/Projects.js"></script>
+    <script defer src="src/components/Experience.js"></script>
+    <script defer src="src/components/Certifications.js"></script>
+    <script defer src="src/components/Services.js"></script>
+    <script defer src="src/components/CareerInterests.js"></script>
+    <script defer src="src/components/Contact.js"></script>
+    <script defer src="src/components/Footer.js"></script>
+    <script defer src="src/components/ScrollToTop.js"></script>
+    <script defer src="src/components/Modals.js"></script>
+    <script defer src="src/App.js"></script>
+  </head>
+  <body class="bg-[#181B20] text-[#F3F4F6]">
+    <div id="root">
+      <div class="flex min-h-screen items-center justify-center bg-[#181B20] text-[#939CA8] font-mono text-sm">
+        Loading portfolio...
+      </div>
+    </div>
+    <noscript>
+      <div style="padding: 2rem; color: #F3F4F6; background: #181B20; font-family: sans-serif;">
+        Please enable JavaScript to view Abdul Rehman's interactive AI Engineer portfolio.
+      </div>
+    </noscript>
+  </body>
+</html>

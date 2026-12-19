@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="80" y1="60" x2="320" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgGrad)"/>
+  <g opacity="0.18" stroke="#38BDF8" stroke-width="1">
+    <path d="M0 80 H400 M0 160 H400 M0 240 H400 M0 320 H400"/>
+    <path d="M80 0 V400 M160 0 V400 M240 0 V400 M320 0 V400"/>
+  </g>
+  <circle cx="200" cy="155" r="54" fill="#1E293B" stroke="url(#ringGrad)" stroke-width="2.5"/>
+  <path d="M104 344 C104 274 146 236 200 236 C254 236 296 274 296 344" fill="#1E293B" stroke="url(#ringGrad)" stroke-width="2.5"/>
+  <text x="200" y="168" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="36" font-weight="700" letter-spacing="2">AR</text>
+  <rect x="82" y="346" width="236" height="28" rx="6" fill="#0B1120" stroke="#263449"/>
+  <text x="200" y="364" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="11">Add assets/profile.jpg to display photo</text>
+</svg>
