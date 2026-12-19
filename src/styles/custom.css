@@ -1,0 +1,185 @@
+/* ==========================================================================
+   Abdul Rehman — AI Engineer Portfolio
+   Design System: Layered Graphite Gray Minimal + Dynamic Theme Support
+   ========================================================================== */
+
+:root {
+  --bg-canvas: #181B20;
+  /* Rich graphite gray */
+  --bg-band: #1E2229;
+  /* Medium slate-gray alternating section */
+  --bg-surface: #252A33;
+  /* Elevated gray card surface */
+  --bg-nested: #1B1F26;
+  /* Recessed nested container */
+  --bg-hover: #2C323D;
+  /* Card hover surface */
+  --border-hairline: #343B46;
+  --border-hover: #4B5565;
+  --text-primary: #F3F4F6;
+  --text-secondary: #C5CBD3;
+  --text-muted: #939CA8;
+  --cta-bg: #F3F4F6;
+  --cta-text: #14171C;
+  --cta-hover: #FFFFFF;
+  --accent: #60A5FA;
+  --nav-bg: rgba(24, 27, 32, 0.9);
+}
+
+[data-theme="light"] {
+  --bg-canvas: #F3F4F6;
+  /* Soft cool gray */
+  --bg-band: #E9ECF0;
+  /* Subtle mid light-gray band */
+  --bg-surface: #FFFFFF;
+  /* Crisp white card surface */
+  --bg-nested: #F8FAFC;
+  /* Nested light surface */
+  --bg-hover: #F9FAFB;
+  --border-hairline: #D1D5DB;
+  --border-hover: #9CA3AF;
+  --text-primary: #111827;
+  --text-secondary: #374151;
+  --text-muted: #6B7280;
+  --cta-bg: #111827;
+  --cta-text: #F9FAFB;
+  --cta-hover: #1F2937;
+  --accent: #2563EB;
+  --nav-bg: rgba(243, 244, 246, 0.92);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: 'Space Grotesk', 'Inter', sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+/* Subtle gray dot pattern for RTL hardware card */
+.bg-hardware-dots {
+  background-image: radial-gradient(rgba(147, 156, 168, 0.22) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+/* Layered gray card with smooth hover lift */
+.minimal-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  transition: border-color 0.22s ease, background-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.minimal-card:hover {
+  border-color: var(--border-hover);
+  background-color: var(--bg-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -14px rgba(0, 0, 0, 0.38);
+}
+
+/* Dynamic caret blink for hero rotating text */
+@keyframes caretPulse {
+
+  0%,
+  49% {
+    opacity: 1;
+  }
+
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.typing-caret {
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  vertical-align: -0.14em;
+  margin-left: 3px;
+  background-color: var(--accent);
+  animation: caretPulse 1s infinite;
+}
+
+/* Scroll Reveal Animations */
+.reveal-base {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-base.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal-base {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .minimal-card:hover {
+    transform: none;
+  }
+
+  .typing-caret {
+    animation: none;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-hairline);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-hover);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
